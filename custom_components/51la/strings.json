@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "51.la 统计分析",
+        "description": "输入您的 51.la API 配置信息。\n{api_limit}",
+        "data": {
+          "mask_id": "掩码ID",
+          "access_key": "访问密钥",
+          "secret_key": "密钥",
+          "use_secure_sign": "使用安全签名",
+          "name": "名称"
+        }
+      }
+    }
+  }
+}

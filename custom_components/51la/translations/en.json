@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "51.la Analytics",
+        "description": "Configure 51.la Analytics integration to monitor your website statistics.",
+        "data": {
+          "mask_id": "Mask ID",
+          "access_key": "Access Key",
+          "base_url": "Base URL",
+          "use_secure_sign": "Use Secure Sign",
+          "name": "Name"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "51.la Analytics Options",
+        "data": {
+          "mask_id": "Mask ID",
+          "access_key": "Access Key",
+          "base_url": "Base URL",
+          "use_secure_sign": "Use Secure Sign"
+        }
+      }
+    }
+  }
+}

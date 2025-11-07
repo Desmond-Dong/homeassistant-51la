@@ -1,0 +1,157 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "51.la 统计分析",
+        "description": "输入您的 51.la API 配置信息。\n{api_limit}",
+        "data": {
+          "mask_id": "掩码ID",
+          "access_key": "访问密钥",
+          "secret_key": "密钥",
+          "use_secure_sign": "使用安全签名",
+          "name": "名称"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "51.la 统计分析选项",
+        "data": {
+          "mask_id": "掩码ID",
+          "access_key": "访问密钥",
+          "secret_key": "密钥",
+          "use_secure_sign": "使用安全签名",
+          "name": "名称"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "51la": {
+        "today_uv": {
+          "name": "今日访客数"
+        },
+        "today_pv": {
+          "name": "今日浏览量"
+        },
+        "today_new_users": {
+          "name": "今日新访客数"
+        },
+        "today_sv": {
+          "name": "今日会话数"
+        },
+        "today_ip": {
+          "name": "今日IP数"
+        },
+        "today_bounce_rate": {
+          "name": "今日跳出率"
+        },
+        "today_avg_duration": {
+          "name": "今日平均访问时长"
+        },
+        "yesterday_uv": {
+          "name": "昨日访客数"
+        },
+        "yesterday_pv": {
+          "name": "昨日浏览量"
+        },
+        "yesterday_new_users": {
+          "name": "昨日新访客数"
+        },
+        "yesterday_sv": {
+          "name": "昨日会话数"
+        },
+        "yesterday_ip": {
+          "name": "昨日IP数"
+        },
+        "yesterday_bounce_rate": {
+          "name": "昨日跳出率"
+        },
+        "yesterday_avg_duration": {
+          "name": "昨日平均访问时长"
+        },
+        "predict_uv": {
+          "name": "预计访客数"
+        },
+        "predict_pv": {
+          "name": "预计浏览量"
+        },
+        "predict_new_users": {
+          "name": "预计新访客数"
+        },
+        "predict_sv": {
+          "name": "预计会话数"
+        },
+        "predict_ip": {
+          "name": "预计IP数"
+        },
+        "month_uv": {
+          "name": "月访客数"
+        },
+        "month_pv": {
+          "name": "月浏览量"
+        },
+        "month_new_users": {
+          "name": "月新访客数"
+        },
+        "month_sv": {
+          "name": "月会话数"
+        },
+        "month_ip": {
+          "name": "月IP数"
+        },
+        "month_bounce_rate": {
+          "name": "月跳出率"
+        },
+        "month_avg_duration": {
+          "name": "月平均访问时长"
+        },
+        "total_uv": {
+          "name": "总访客数"
+        },
+        "total_pv": {
+          "name": "总浏览量"
+        },
+        "total_new_users": {
+          "name": "总新访客数"
+        },
+        "total_sv": {
+          "name": "总会话数"
+        },
+        "total_ip": {
+          "name": "总IP数"
+        },
+        "total_bounce_rate": {
+          "name": "总跳出率"
+        },
+        "total_avg_duration": {
+          "name": "总平均访问时长"
+        },
+        "top_uv": {
+          "name": "历史最高访客数"
+        },
+        "top_pv": {
+          "name": "历史最高浏览量"
+        },
+        "top_new_users": {
+          "name": "历史最高新访客数"
+        },
+        "top_sv": {
+          "name": "历史最高会话数"
+        },
+        "top_ip": {
+          "name": "历史最高IP数"
+        },
+        "top_bounce_rate": {
+          "name": "历史最高跳出率"
+        },
+        "top_avg_duration": {
+          "name": "历史最高平均访问时长"
+        }
+      }
+    }
+  }
+}
